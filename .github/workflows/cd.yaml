@@ -33,7 +33,7 @@ jobs:
           key: recettes-images-${{ github.sha }}
           restore-keys: recettes-images-
       - name: Build recipe website
-        run: recettes build recipes --destination site --title "Mis Recetas" --lang es --base-url https://recetas.ariadnamvalls.com/
+        run: recettes build recipes --destination site --title "Mis Recetas" --lang es --base-url https://recetas.ariadnamvalls.com/ --recipes-folder ""
       - name: Compute picture cache key
         id: cache-key
         run: echo "key=recettes-images-${{ hashFiles('.recettes-cache/**') }}" >> "$GITHUB_OUTPUT"
@@ -43,6 +43,13 @@ jobs:
         with:
           path: .recettes-cache
           key: ${{ steps.cache-key.outputs.key }}
+      - name: Redirect old recipe URLs
+        run: |
+          mkdir -p site/recipes
+          for f in site/*.html; do
+            n=$(basename "$f"); [ "$n" = index.html ] && continue
+            printf '<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0; url=../%s"><link rel="canonical" href="../%s"><a href="../%s">→</a>\n' "$n" "$n" "$n" > "site/recipes/$n"
+          done
       - name: Publish to gh-pages
         uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         with:
