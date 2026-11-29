@@ -14,7 +14,7 @@ lang: es
 
 ## Paso 2
 
-Ponerlas en una bandeja, *aliñar* con {{ aceite de oliva }}, {{ sal }} y {{ pimienta }}.
+Ponerlas en una bandeja, *aliñar* con {{ aceite de oliva }}, {{ sal }}, {{ pimienta }}, y {{ parmesano (opcional) }}.
 
 ## Paso 3
 
