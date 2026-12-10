@@ -1,5 +1,5 @@
 ---
-title: Ramen de zanahoria, tofu, cebolla y pak choi
+title: Ramen vegetal
 portions: 2
 preparation: 10min
 cuisson: 15min
