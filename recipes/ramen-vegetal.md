@@ -7,18 +7,22 @@ tags: sopa, vegano
 lang: es
 ---
 
-<!-- descripción original (IMG_4980.HEIC): Ramen zanahoria, tofu, cebolla, backchoi -->
+<!-- descripción original (IMG_4980.HEIC): Ramen vegetal -->
 
 # Preparación
 
 ## Paso 1
 
-*Saltear* {{ 1 cebolla }} en tiras y {{ 1 zanahoria }} en rodajas con un poco de {{ aceite }}.
+*Saltear* {{ cebolla }} o {{ puerro }} en tiras y {{ zanahoria }} y  {{ boniato }} en rodajas o cualquier verdura que queramos poner con un poco de {{ aceite de coco }}.
 
 ## Paso 2
 
-Añadir {{ 750ml de caldo de verduras }}, {{ 2 cdas de salsa de soja }} y {{ 150g de tofu }} en dados, y *cocer* 10min. Añadir {{ 1 pak choi }} troceado los últimos 2min.
+Añadir {{ agua }}, {{ 2 cdas de salsa de soja }} , {{ shitake}} y {{ tofu }} en dados, y *cocer* 10min. Añadir si queremos {{ 1 pak choi }} troceado los últimos 2min.
 
 ## Paso 3
 
-*Cocer* {{ 2 raciones de fideos de ramen }}, repartir en los boles y verter el caldo con las verduras. Servir con {{ alga nori }} en trozos.
+  Cuando las verduras ya estén cocinadas apagar el fuego, poner un poco del caldo caliente en un vaso y poner 1 crda de {{miso}} por porción, remover hasta que esté bien disuelto y añadir en el caldo principal.
+
+## Paso 4
+
+*Cocer* {{ fideos de ramen }}, repartir en los boles y verter el caldo con las verduras. Servir con {{ alga nori }} en trozos.
